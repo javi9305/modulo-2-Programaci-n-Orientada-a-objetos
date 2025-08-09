@@ -1,0 +1,32 @@
+
+package conversion2;
+
+
+public class Escritor extends Empleado {
+    
+    final TipoEscritura tipoEscritura;
+    
+    public Escritor(String nombre, double sueldo, TipoEscritura tipoEscritura){
+      super(nombre,sueldo);
+      this.tipoEscritura = tipoEscritura;
+    }
+    
+    @Override
+    public String obtenerDetalles(){
+        System.out.println("Metodo de la clase hija");
+        return super.obtenerDetalles() + ",tipoEscritura: " + tipoEscritura.getDescripcion();
+    }
+    
+    public TipoEscritura getTipoEscritura(){
+        return this.tipoEscritura;
+    }
+
+    @Override
+    public String toString() {
+        return "Escritor{" + "tipoEscritura=" + tipoEscritura + '}' + super.toString();
+    }
+    
+    
+    
+    
+}

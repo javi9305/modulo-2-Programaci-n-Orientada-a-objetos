@@ -1,0 +1,19 @@
+
+package modificadordefault;
+
+/*
+el modificiador default es mas restrictivo ya que solo se
+usa dentro del mismo paquete, de lo contrario si se usa
+en otro paquete marcaria error.
+
+
+*/
+public class TestModificadoresAcceso {
+    public static void main(String[] args) {
+        Clase1 clase1 = new Clase1();
+        clase1.atributoDefault = "Cambio desde la prueba";
+        System.out.println("clase1 atributo default = " + clase1.atributoDefault);
+        clase1.metodoDefault();
+    }
+  
+}
